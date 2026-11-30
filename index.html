@@ -659,6 +659,17 @@ function openSpot(s){
     im.style.maxWidth='86vw'; im.style.maxHeight='72vh'; im.style.objectFit='contain';
     im.style.borderRadius='10px'; im.style.display='block';
     body.appendChild(im);
+    if(s.name === '荷花池'){
+      const a = document.createElement('a');
+      a.href = 'lotus.html';
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = '进入 3D 荷塘 · 石桥';
+      a.style.cssText = 'display:block;margin:14px auto 2px;padding:10px 22px;max-width:260px;text-align:center;'+
+        'border-radius:999px;border:2px solid #5e3b1c;background:linear-gradient(180deg,#f6e2b6,#cba469);'+
+        'color:#3f2711;font-weight:700;text-decoration:none;font-size:14px';
+      body.appendChild(a);
+    }
     if(pics.length > 1){
       const bar = document.createElement('div');
       bar.style.cssText='display:flex;gap:14px;align-items:center;justify-content:center;margin-top:10px';
